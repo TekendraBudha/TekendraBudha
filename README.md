@@ -1,9 +1,14 @@
 # 👋 Hi, I'm Tekendra Budha
 
+
 🎓 **Master’s Student in Information Technology (MIT)**
+
 🔐 **Cyber Security Specialization**
+
 🏫 **Nepal Open University (NOU)**
+
 💼 **Head Technical Assistant (IT)** – Tribhuvan University, Jumla Multiple Campus
+
 📍 Nepal
 
 ---
